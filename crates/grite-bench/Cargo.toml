@@ -11,6 +11,7 @@ keywords.workspace = true
 categories.workspace = true
 description = "TUI benchmark tool for testing concurrent agent writes to grite"
 readme = "../../README.md"
+publish = false
 
 [[bin]]
 name = "grite-bench"

@@ -376,7 +376,7 @@ mod tests {
         std::env::set_current_dir(temp.path()).unwrap();
 
         let git_dir = GriteContext::find_git_dir().unwrap();
-        assert_eq!(git_dir, temp.path().join(".git"));
+        assert_eq!(git_dir.canonicalize().unwrap(), temp.path().join(".git").canonicalize().unwrap());
 
         std::env::set_current_dir(original_cwd).unwrap();
     }
@@ -448,7 +448,7 @@ mod tests {
 
         // Should still find .git from parent
         let git_dir = GriteContext::find_git_dir().unwrap();
-        assert_eq!(git_dir, temp.path().join(".git"));
+        assert_eq!(git_dir.canonicalize().unwrap(), temp.path().join(".git").canonicalize().unwrap());
 
         std::env::set_current_dir(original_cwd).unwrap();
     }
