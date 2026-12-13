@@ -499,10 +499,9 @@ Learn more at [neullabs.com](https://www.neullabs.com).
 
 ---
 
-## Part of the tokenshore software factory
+## Related projects
 
-grite is where factory work becomes visible in your repository: every card, claim and dependency lives in `refs/grite`. See [tokenshore/factory](https://github.com/tokenshore/factory) for how
-the parts fit together.
+grite stands on its own: nothing here requires any other project. It is maintained in the [tokenshore](https://github.com/tokenshore) organization alongside other tools for building software with AI agents.
 
 ## License
 
