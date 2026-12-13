@@ -2,13 +2,13 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](../LICENSE)
 [![PyPI](https://img.shields.io/pypi/v/grite-cli)](https://pypi.org/project/grite-cli/)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/neul-labs/grite/ci.yml?branch=main)](https://github.com/neul-labs/grite/actions)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/tokenshore/grite/ci.yml?branch=main)](https://github.com/tokenshore/grite/actions)
 
 **Git-backed issue tracking for coding agents and humans — distributed via PyPI.**
 
 This package provides the `grite` and `grite-daemon` binaries as a pip-installable Python package. It is a thin wrapper around the native Rust binaries, automatically downloading the correct platform-specific binary during installation.
 
-**[Website](https://grite.neullabs.com)** · **[Documentation](https://docs.neullabs.com/grite)** · **[GitHub](https://github.com/neul-labs/grite)**
+**[Website](https://grite.neullabs.com)** · **[Documentation](https://docs.neullabs.com/grite)** · **[GitHub](https://github.com/tokenshore/grite)**
 
 ---
 
@@ -100,7 +100,7 @@ For deeper integration, consider using the Rust library [`libgrite-cli`](https:/
 
 For full documentation, including architecture, API reference, and advanced usage, see the main project:
 
-- [github.com/neul-labs/grite](https://github.com/neul-labs/grite)
+- [github.com/tokenshore/grite](https://github.com/tokenshore/grite)
 - [docs.neullabs.com/grite](https://docs.neullabs.com/grite)
 
 ## Part of the Neul Labs toolchain
