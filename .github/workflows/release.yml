@@ -369,7 +369,7 @@ jobs:
           SHA256="${{ steps.sha.outputs.sha256 }}"
 
           # Clone tap repo
-          git clone https://x-access-token:${{ secrets.HOMEBREW_TAP_TOKEN }}@github.com/neul-labs/homebrew-tap.git tap
+          git clone https://x-access-token:${{ (secrets.PACKAGE_REPOS_TOKEN || secrets.HOMEBREW_TAP_TOKEN) }}@github.com/neul-labs/homebrew-tap.git tap
 
           # Update formula
           cat > tap/Formula/grite.rb << EOF
