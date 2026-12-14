@@ -32,8 +32,8 @@ dependencies = []
 [project.urls]
 Homepage = "https://grite.neullabs.com"
 Documentation = "https://docs.neullabs.com/grite"
-Repository = "https://github.com/neul-labs/grite"
-Issues = "https://github.com/neul-labs/grite/issues"
+Repository = "https://github.com/tokenshore/grite"
+Issues = "https://github.com/tokenshore/grite/issues"
 
 [project.scripts]
 grite = "grite_cli:main"
